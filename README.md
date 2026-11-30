@@ -162,11 +162,20 @@ Digital healthcare platform supporting mental health services, personalized trea
 
 **Focus:** Mobile Architecture, Technical Leadership, Healthcare, Real-Time Communication, End-to-End Mobile Delivery.
 
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.softera.awafi)
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/awafi-%D8%B9%D9%88%D8%A7%D9%81%D9%8A/id6746213869)
+
+---
+
 ### CBot — Autonomous Robot Control Platform
 
 Intelligent mobile control and monitoring platform for autonomous UV-C disinfection robots.
 
 **Focus:** IoT, BLE, TCP/IP Sockets, Robotics, Device Communication, Technical Ownership.
+
+[![Project Website](https://img.shields.io/badge/Project_Website-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cbotrobots.com/)
+
+---
 
 ### Fatoorah POS — Point of Sale & Invoicing
 
@@ -174,17 +183,30 @@ Mobile POS and invoicing platform supporting sales transactions, inventory manag
 
 **Focus:** Mobile Engineering, Business Requirements Analysis, Technical Leadership, Team Coordination.
 
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.fatoorah.pos_app)
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/fatoorah-pos-%D9%81%D8%A7%D8%AA%D9%88%D8%B1%D8%A9/id6608977942)
+
+---
+
 ### Quran Memorizers — Educational Platform
 
 Interactive Quran memorization application supporting personalized plans, revision tests, recitations, offline reading, and collaborative learning.
 
 **Focus:** Real-Time Chat, Notifications, CI/CD, Accelerated Product Launch, Shorebird Code Push.
 
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tamayyuzcenter.huffazulquran)
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/%D8%AD%D9%81%D8%A7%D8%B8-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86/id6477892177)
+
+---
+
 ### Your Schools — School Management Platform
 
 Mobile application supporting academic schedules, examinations, homework, fees, announcements, and school communication.
 
 **Focus:** Independent Project Ownership, Mobile Development, Backend Integration, Production Maintenance.
+
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.elnooronline.madaresco)
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/eg/app/your-schools-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%D9%83%D9%85/id1459034556)
 
 > Professional projects may be maintained in private repositories to respect intellectual property and client confidentiality.
 
