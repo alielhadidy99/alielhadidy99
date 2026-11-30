@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./banner.png" alt="Ali Elhadidy | Senior Flutter Developer | Senior Mobile Engineer" width="100%"/>
+  <img src="./github_banner.png" alt="Ali Elhadidy | Senior Flutter Developer | Senior Mobile Engineer" width="100%"/>
 </p>
 
 <p align="center">
