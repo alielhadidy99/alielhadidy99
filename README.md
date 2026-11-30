@@ -144,7 +144,8 @@ I leverage AI-assisted engineering tools to improve development efficiency, code
 
 | Company | Role | Period |
 |---|---|---|
-| Softera | Senior Flutter Developer / Mobile Lead | Dec 2022 – Present |
+| Softera | Mobile Technical Lead / Senior Mobile Engineer | Dec 2025 – Present |
+| Softera | Senior Flutter Developer | Dec 2022 – Nov 2025 |
 | Progma Tech | Senior Flutter Developer / Mobile Lead | Jan 2025 – Sep 2025 |
 | Fatoorah SA | Senior Flutter Developer / Mobile Technical Lead | Jun 2024 – Jul 2025 |
 | Tamayyuz Center | Senior Flutter Developer | Feb 2024 – Jul 2024 |
